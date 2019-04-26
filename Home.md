@@ -4,7 +4,7 @@ PassCheck doesn't log or store passwords that have been entered into it, the onl
 
 ## Features
 * [Strength check](https://github.com/apacketofsweets/PassCheck/wiki/Strength-check)
-* [Breach check](https://github.com/apacketofsweets/PassCheck/wiki/Breach-check
+* [Breach check](https://github.com/apacketofsweets/PassCheck/wiki/Breach-check)
 
 ## Wiki
 * [Setup](https://github.com/apacketofsweets/PassCheck/wiki/Setup)
