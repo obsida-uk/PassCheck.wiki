@@ -1,0 +1,3 @@
+This software was written for educational use. The author does not take responsbility for anything that may occur as a result of using this software.
+
+PassCheck doesn't log or store passwords that have been entered into it, the only place your password is transmitted to is to haveibeenpwned.com over a HTTPS connection. No information regarding you is logged against that password, so it is not possible to identify what user or IP address has checked a password on the site.
