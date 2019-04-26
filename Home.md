@@ -1,4 +1,4 @@
-![](https://github.com/apacketofsweets/PassCheck/blob/master/images/passcheck.png)
+![](https://github.com/apacketofsweets/PassCheck/blob/master/screenshots/logo-wide.png)
 
 A lightweight Javascript web application that allows users to test the strength of a password, how long it may take to crack as well as check to see if it has been featured in a known data breach.
 
